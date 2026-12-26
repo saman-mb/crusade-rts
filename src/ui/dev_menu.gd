@@ -125,6 +125,9 @@ func _populate_tileset_list() -> void:
 
 
 func _unhandled_input(event: InputEvent) -> void:
+	# Until setup binds the map, leave Escape and the tree's pause state alone.
+	if _map_system == null:
+		return
 	if event.is_action_pressed("ui_cancel"):
 		_mode.toggle_menu()
 		_apply()
