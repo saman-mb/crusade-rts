@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://tools/dev_menu_harness.gd" id="1_harness"]
+[ext_resource type="PackedScene" path="res://src/nodes/map_system.tscn" id="2_map"]
+
+[node name="DevMenuHarness" type="Node"]
+process_mode = 3
+script = ExtResource("1_harness")
+
+[node name="MapSystem" parent="." instance=ExtResource("2_map")]
+process_mode = 1
